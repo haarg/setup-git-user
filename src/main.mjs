@@ -18,7 +18,9 @@ async function run() {
   core.setOutput('user-id', user_info.id);
   core.setOutput('user-email', user_info.email);
 
-  core.setOutput('user-full', `${user_info.name} <${user_info.email}>`);
+  const user_name = user_info.name || user_info.login;
+
+  core.setOutput('user-full', `${user_name} <${user_info.email}>`);
 
   if (core.getBooleanInput('config-global')) {
     await exec.exec('git', ['config', '--global', 'user.name', user_info.name]);
