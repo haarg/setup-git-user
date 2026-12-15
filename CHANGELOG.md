@@ -1,5 +1,15 @@
 # Change log
 
+## 2.1.1 (2026-12-15)
+
+### Updates
+
+* Updated prereqs
+
+### Fixes
+
+* Fix undefined name used in email by falling back to login
+
 ## 2.1.0 (2026-04-02)
 
 ### Updates
