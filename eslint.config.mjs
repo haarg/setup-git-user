@@ -32,6 +32,14 @@ export default [
           align: 'value',
         },
       ],
+      '@stylistic/no-multi-spaces': [
+        'error',
+        {
+          exceptions: {
+            Property: true,
+          },
+        },
+      ],
     },
   },
 ];

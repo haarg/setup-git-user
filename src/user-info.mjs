@@ -1,8 +1,7 @@
 export const getUserInfo = async function ({ token, user, app, jwt, noreply }) {
   if ((app && (jwt || user))
     || (jwt && (app || user))
-    || (user && (app || jwt))
-  ) {
+    || (user && (app || jwt))) {
     throw new Error('Only one of app, user, or jwt can be set!');
   }
 
