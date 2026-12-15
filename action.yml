@@ -28,10 +28,10 @@ outputs:
   user-login:
     description: User login
   user-name:
-    description: User name
+    description: User name. May not be available.
   user-id:
     description: User id
   user-email:
     description: User email
   user-full:
-    description: User name with email
+    description: User name with email. Login will be used if name is not available.

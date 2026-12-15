@@ -6,7 +6,7 @@ user or app.
 For users, the user's public email and name will be used by default.
 
 For apps, or if the user's email is not public, an email of the form
-`123456+user-name@users.noreply.github.com` will be used.
+`123456+user-login@users.noreply.github.com` will be used.
 
 The email address configured should allow GitHub to link commits created to
 the given user or app.
